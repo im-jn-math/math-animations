@@ -19,7 +19,7 @@
  function endNative(){const end=document.exitFullscreen||document.webkitExitFullscreen;if(native()&&end){try{Promise.resolve(end.call(document)).catch(()=>{});}catch(e){}}}
  function enter(user){const ticket=++generation;show(true);if(!user)return;const request=root.requestFullscreen||root.webkitRequestFullscreen;if(request&&!native()){try{Promise.resolve(request.call(root)).then(()=>{if(ticket!==generation&&!active)endNative();}).catch(()=>{});}catch(e){}}}
  function leave(){++generation;show(false);endNative();}
- panel.querySelectorAll('.panelhead button').forEach(b=>{b.removeAttribute('onclick');b.onclick=null;b.type='button';b.setAttribute('aria-label','全螢幕');b.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();enter(true);},true);});
+ panel.querySelectorAll('.panelhead button:not(#reset)').forEach(b=>{b.removeAttribute('onclick');b.onclick=null;b.type='button';b.setAttribute('aria-label','全螢幕');b.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();enter(true);},true);});
  exit.textContent='⛶';exit.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();leave();},true);
  function rotated(){if(auto())enter(false);else if(!orientation.matches&&mobile())leave();}
  if(orientation.addEventListener)orientation.addEventListener('change',rotated);else orientation.addListener(rotated);
