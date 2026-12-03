@@ -5,3 +5,15 @@
 .lesson .title-row .topic-tabs button[aria-selected=true]{background:#174c3d;color:white}
 @media(max-width:700px){.lesson #desc{height:112px!important;min-height:112px!important;max-height:112px!important;font-size:16px}.lesson .title-row .topic-tabs{width:auto;flex:1;max-width:70%}.lesson .title-row .topic-tabs button{font-size:12px;padding:5px 3px}}
 .animation-landscape .lesson .title-row .topic-tabs{display:none!important}
+
+/* Common title and drawing frame, including lessons without tabs. */
+html:not(.animation-landscape) .lesson .title-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:38px;flex:none}
+html:not(.animation-landscape) .lesson .panel{position:relative}
+html:not(.animation-landscape) .lesson .panelhead{display:block!important;position:absolute!important;top:8px;right:8px;left:auto!important;min-height:0!important;padding:0!important;z-index:5}
+html:not(.animation-landscape) .lesson .panelhead>button:last-child{position:static!important;width:36px;height:36px;padding:0!important;font-size:22px}
+html:not(.animation-landscape) .lesson .panel>#drawing{margin-top:38px}
+.lesson.unified-controls footer #steps button[hidden]{display:none!important}
+.lesson.unified-controls footer #play{z-index:3;pointer-events:auto;touch-action:manipulation}
+.lesson.unified-controls footer #play::before{pointer-events:none}
+.lesson.unified-controls footer #play[data-playing="true"]::before{clip-path:polygon(8% 0,39% 0,39% 100%,8% 100%,8% 0,61% 0,92% 0,92% 100%,61% 100%,61% 0)}
+.lesson.unified-controls footer #play[data-playing="false"]::before{clip-path:polygon(20% 0,100% 50%,20% 100%)}
