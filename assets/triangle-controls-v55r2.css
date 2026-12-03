@@ -6,3 +6,6 @@
 .lesson .panel .shape-controls #reset::before,.lesson footer #reset::before{content:'↺';font-size:23px;line-height:1}
 .lesson .panel .shape-controls #reset:focus-visible,.lesson .panel .shape-controls select:focus-visible{outline:2px solid #287a65;outline-offset:2px}
 @media(max-width:700px){.lesson .panel .shape-controls select{font-size:13px!important}}
+
+.lesson .shape-controls #reset,.lesson footer #reset{display:none!important}
+.lesson #drawing{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}
