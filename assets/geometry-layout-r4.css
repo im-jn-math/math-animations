@@ -16,3 +16,24 @@ main.reflection-page #note{font-size:13px;line-height:1.4;text-align:center}
 @media(max-width:700px){main.reflection-page #diagram{width:min(100%, max(240px, calc(100dvh - 290px)))!important}main.reflection-page #controls button{min-width:58px;padding:0 8px}main.reflection-page #reflection-actions button{min-width:70px}main.reflection-page #controls input[type=range]{max-width:38%}}
 main.reflection-page .lesson:has(#practice-picker:not([hidden])) #diagram{width:min(100%,760px,max(300px,calc(100dvh - 285px)))!important}
 @media(max-width:700px){main.reflection-page .lesson:has(#practice-picker:not([hidden])) #diagram{width:min(100%,max(220px,calc(100dvh - 330px)))!important}}
+
+/* r11: discrete axis controls and desktop operation column */
+main.reflection-page #controls .axis-buttons{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;max-width:420px}
+main.reflection-page #controls .axis-buttons button{min-width:0!important;width:100%;height:36px;min-height:36px;padding:2px!important;display:flex;align-items:center;justify-content:center}
+main.reflection-page #controls .axis-buttons svg{width:26px;height:26px;min-height:0;background:none;flex:none}
+@media(min-width:701px){
+main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(180px,240px) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;align-items:start;gap:12px 18px}
+main.reflection-page #controls{grid-column:1;grid-row:1;align-self:start;order:0}
+main.reflection-page #controls .axis-buttons{grid-template-columns:repeat(4,minmax(0,1fr))}
+main.reflection-page #practice-picker{grid-column:1;grid-row:2;width:100%;margin:0}
+main.reflection-page #practice-picker svg{max-width:100%}
+main.reflection-page #reflection-actions{grid-column:1;grid-row:3;flex-wrap:wrap}
+main.reflection-page #note{grid-column:1;grid-row:4;text-align:left;align-self:start}
+main.reflection-page #diagram,main.reflection-page .lesson:has(#practice-picker:not([hidden])) #diagram{grid-column:2;grid-row:1/5;width:min(100%,calc(100dvh - 145px))!important;height:auto!important;justify-self:center;align-self:center}
+main.geometry-lesson:not(.reflection-page)>.lesson[data-mode="build"]{display:grid;grid-template-columns:180px minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:8px 16px}
+main.geometry-lesson:not(.reflection-page) #diagram{grid-column:2;grid-row:1/5;height:100%;min-height:0}
+main.geometry-lesson:not(.reflection-page) #stack{grid-column:1;grid-row:2;align-self:center;justify-self:center}
+main.geometry-lesson:not(.reflection-page) #controls{grid-column:1;grid-row:3;justify-content:center}
+main.geometry-lesson:not(.reflection-page) #note{grid-column:1;grid-row:4;align-self:start}
+}
+@media(max-width:700px){main.reflection-page #controls .axis-buttons{max-width:100%}main.reflection-page #diagram{width:min(100%,max(220px,calc(100dvh - 345px)))!important}}
