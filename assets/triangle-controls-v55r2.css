@@ -10,4 +10,4 @@
 
 .lesson #drawing{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}
 
-.lesson .panel .shape-controls #reset{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:0 6px!important;font-size:13px!important;color:#64748b!important}.lesson .panel .shape-controls #reset::before{content:none!important}
+.lesson .panel .shape-controls #reset{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:0 6px!important;font-size:13px!important;color:#A0AAB4!important}.lesson .panel .shape-controls #reset::before{content:none!important}
