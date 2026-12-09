@@ -2,8 +2,8 @@
 /* Shared animation layout: circumcenter reference */
 .lesson #desc{box-sizing:border-box;flex:0 0 auto;height:120px!important;min-height:120px!important;max-height:120px!important;overflow:auto;overflow-wrap:anywhere;align-self:stretch;font-size:18px;line-height:1.4;padding:6px 10px}
 .lesson .title-row .topic-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:min(52%,420px);margin:0}
-.lesson .title-row .topic-tabs button{box-sizing:border-box;border:1px solid #174C3D38;background:white;color:#174C3D;padding:6px 5px;border-radius:7px;font-size:14px;font-weight:650;white-space:nowrap;cursor:pointer}
-.lesson .title-row .topic-tabs button[aria-selected=true]{background:#174C3D;color:white}
+.lesson .title-row .topic-tabs button{box-sizing:border-box;border:1px solid #cbdad3;background:white;color:#174c3d;padding:6px 5px;border-radius:7px;font-size:14px;font-weight:650;white-space:nowrap;cursor:pointer}
+.lesson .title-row .topic-tabs button[aria-selected=true]{background:#174c3d;color:white}
 @media(max-width:700px){.lesson #desc{height:112px!important;min-height:112px!important;max-height:112px!important;font-size:16px}.lesson .title-row .topic-tabs{width:auto;flex:1;max-width:70%}.lesson .title-row .topic-tabs button{font-size:12px;padding:5px 3px}}
 .animation-landscape .lesson .title-row .topic-tabs{display:none!important}
 

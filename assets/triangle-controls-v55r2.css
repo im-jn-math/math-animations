@@ -1,13 +1,13 @@
 /* V55-r2: lightweight triangle controls, all viewport sizes */
 .lesson .panel .shape-controls{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;gap:8px!important;display:flex;align-items:center;justify-content:center;white-space:nowrap}
 .lesson .panel .shape-controls>span,.lesson .panel .shape-controls>label:not(:has(select)){display:none!important}
-.lesson .panel .shape-controls select,.lesson #preset,.lesson #euler-shape,.lesson #shape{appearance:auto;background:transparent!important;border:0!important;box-shadow:none!important;color:#174C3D!important;font-size:14px!important;font-weight:600;padding:4px 3px!important;min-height:36px!important;width:auto!important;max-width:none!important;cursor:pointer}
-.lesson .panel .shape-controls #reset,.lesson footer #reset{background:transparent!important;border:0!important;box-shadow:none!important;color:#174C3D!important;font-size:0!important;width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;display:inline-grid!important;place-items:center;cursor:pointer}
+.lesson .panel .shape-controls select,.lesson #preset,.lesson #euler-shape,.lesson #shape{appearance:auto;background:transparent!important;border:0!important;box-shadow:none!important;color:#174c3d!important;font-size:14px!important;font-weight:600;padding:4px 3px!important;min-height:36px!important;width:auto!important;max-width:none!important;cursor:pointer}
+.lesson .panel .shape-controls #reset,.lesson footer #reset{background:transparent!important;border:0!important;box-shadow:none!important;color:#174c3d!important;font-size:0!important;width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;display:inline-grid!important;place-items:center;cursor:pointer}
 .lesson .panel .shape-controls #reset::before,.lesson footer #reset::before{content:'↺';font-size:23px;line-height:1}
-.lesson .panel .shape-controls #reset:focus-visible,.lesson .panel .shape-controls select:focus-visible{outline:2px solid #287A65;outline-offset:2px}
+.lesson .panel .shape-controls #reset:focus-visible,.lesson .panel .shape-controls select:focus-visible{outline:2px solid #287a65;outline-offset:2px}
 @media(max-width:700px){.lesson .panel .shape-controls select{font-size:13px!important}}
 
 
 .lesson #drawing{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}
 
-.lesson .panel .shape-controls #reset{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:0 6px!important;font-size:13px!important;color:#64748B!important}.lesson .panel .shape-controls #reset::before{content:none!important}
+.lesson .panel .shape-controls #reset{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:0 6px!important;font-size:13px!important;color:#64748b!important}.lesson .panel .shape-controls #reset::before{content:none!important}
