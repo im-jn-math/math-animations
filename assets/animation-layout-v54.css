@@ -1,4 +1,15 @@
-@import url("triangle-controls-v55r2.css?v=55r4");
+/* V55-r2: lightweight triangle controls, all viewport sizes */
+.lesson .panel .shape-controls{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;gap:8px!important;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.lesson .panel .shape-controls>span,.lesson .panel .shape-controls>label:not(:has(select)){display:none!important}
+.lesson .panel .shape-controls select,.lesson #preset,.lesson #euler-shape,.lesson #shape{appearance:auto;background:transparent!important;border:0!important;box-shadow:none!important;color:#174c3d!important;font-size:14px!important;font-weight:600;padding:4px 3px!important;min-height:36px!important;width:auto!important;max-width:none!important;cursor:pointer}
+.lesson .panel .shape-controls #reset,.lesson footer #reset{background:transparent!important;border:0!important;box-shadow:none!important;color:#174c3d!important;font-size:0!important;width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;display:inline-grid!important;place-items:center;cursor:pointer}
+.lesson .panel .shape-controls #reset::before,.lesson footer #reset::before{content:'↺';font-size:23px;line-height:1}
+.lesson .panel .shape-controls #reset:focus-visible,.lesson .panel .shape-controls select:focus-visible{outline:2px solid #287a65;outline-offset:2px}
+@media(max-width:700px){.lesson .panel .shape-controls select{font-size:13px!important}}
+
+.lesson #drawing{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}
+
+.lesson .panel .shape-controls #reset{display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;padding:0 6px!important;font-size:13px!important;color:#A0AAB4!important}.lesson .panel .shape-controls #reset::before{content:none!important}
 /* Shared animation layout: circumcenter reference */
 .lesson #desc{box-sizing:border-box;flex:0 0 auto;height:120px!important;min-height:120px!important;max-height:120px!important;overflow:auto;overflow-wrap:anywhere;align-self:stretch;font-size:18px;line-height:1.4;padding:6px 10px}
 .lesson .title-row .topic-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:min(52%,420px);margin:0}
@@ -18,6 +29,5 @@ html:not(.animation-landscape) .lesson .panel>#drawing{margin-top:38px}
 .lesson.unified-controls footer #play::before{pointer-events:none}
 .lesson.unified-controls footer #play[data-playing="true"]::before{clip-path:polygon(8% 0,39% 0,39% 100%,8% 100%,8% 0,61% 0,92% 0,92% 100%,61% 100%,61% 0)}
 .lesson.unified-controls footer #play[data-playing="false"]::before{clip-path:polygon(20% 0,100% 50%,20% 100%)}
-
 
 html:not(.animation-landscape) main.compact-description #desc{height:76px!important;min-height:76px!important;max-height:76px!important;padding:6px 10px!important} @media(max-width:700px){html:not(.animation-landscape) main.compact-description #desc{height:76px!important;min-height:76px!important;max-height:76px!important}}

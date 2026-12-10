@@ -1,34 +1,11 @@
 
 main.geometry-lesson{box-sizing:border-box;display:flex;flex-direction:column;gap:8px;height:100dvh;min-height:0;padding:16px 24px;overflow:auto}main.geometry-lesson>.lesson-top{display:flex;align-items:center;justify-content:space-between;min-height:36px;flex:none}main.geometry-lesson>h1{font-size:24px;margin:0;min-height:38px;display:flex;align-items:center;flex:none}main.geometry-lesson>.lesson{box-sizing:border-box;flex:1;min-height:0;height:auto;max-width:none;width:100%;padding:12px;border:1px solid #dce5df;border-radius:16px;background:white;gap:6px}main.geometry-lesson .mobile-back{display:none}@media (max-width:700px){main.geometry-lesson{height:calc(100dvh - 64px);padding:8px;gap:5px}main.geometry-lesson>h1{font-size:20px}main.geometry-lesson>.lesson{padding:7px}main.geometry-lesson .mobile-back{display:inline-flex}}
- 
-
 
 /* r10: reflection canvas takes priority over spare vertical space. */
 
-
-
-
-
-
-
-
-
-
-
-
-
 /* r11: discrete axis controls and desktop operation column */
 
-
-
 @media (min-width:701px){
-
-
-
-
-
-
-
 
 main.geometry-lesson:not(.reflection-page)>.lesson[data-mode="build"]{display:grid;grid-template-columns:180px minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:8px 16px}
 main.geometry-lesson:not(.reflection-page) #diagram{grid-column:2;grid-row:1/5;height:100%;min-height:0}
@@ -37,17 +14,7 @@ main.geometry-lesson:not(.reflection-page) #controls{grid-column:1;grid-row:3;ju
 main.geometry-lesson:not(.reflection-page) #note{grid-column:1;grid-row:4;align-self:start}
 }
 
-
 /* Reflection operation panel */
-
-
-
-
-
-
-
-
-
 
 /* Reflection layout */
 main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);grid-template-rows:1fr;align-items:center;gap:24px;overflow:auto}
