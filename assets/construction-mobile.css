@@ -1,0 +1,16 @@
+
+/* Mobile: prevent browser text inflation and contain wide equations. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:700px){
+html:not(.animation-landscape) main.lesson{min-width:0;max-width:100%;}
+.lesson .property-view{min-width:0;max-width:100%;overflow-x:hidden!important}
+.lesson .property-card{grid-template-columns:minmax(0,1fr)!important;min-width:0;max-width:100%}
+.lesson .property-copy,.lesson .property-proof,.lesson .property-result{min-width:0;max-width:100%;box-sizing:border-box}
+.lesson .property-copy{font-size:16px!important;line-height:1.85!important;overflow-wrap:break-word}
+.lesson .property-copy mjx-container[display="true"]{display:block!important;max-width:100%;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;padding:.45em 0!important;margin:.45em 0!important;line-height:normal!important}
+.lesson .property-copy mjx-container[display="true"] mjx-math{white-space:nowrap!important;min-width:max-content;line-height:normal!important}
+.lesson .property-copy mjx-container:not([display="true"]){line-height:normal!important;max-width:100%}
+.lesson .property-tabs{max-width:100%;flex-wrap:wrap!important;gap:5px!important}
+.lesson .property-tabs button{font-size:clamp(12px,3.5vw,15px)!important;padding:7px 6px!important;min-width:0;white-space:normal;line-height:1.35}
+.lesson .property-proof{padding:10px!important}
+}
