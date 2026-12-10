@@ -12,8 +12,8 @@ function button(t,fn){let b=document.createElement('button');b.type='button';b.t
 function next(){if(!deck.length)deck=shuffle([...banks[kind]]);const q=deck.pop();angle=q.angle;anchor=q.anchor;src=q.pts;ans=[];done=true;checked=false;count++;draw()}
 function reset(){ans=[];checked=false;if(mode==='free'){src=[];done=false}draw()}
 const free=button('自由探索',()=>{mode='free';anchor=[8,8];reset()}),quiz=button('作圖練習',()=>{mode='quiz';kind=2;deck=[];count=0;next()});group('操作模式',free,quiz).classList.add('mode-selector');
-function freeNormal(){return [[0,1],[1,1],[1,0],[1,-1],[0,1]][freeAngle/45]}
-const slider=document.createElement('input');slider.type='range';slider.min=0;slider.max=180;slider.step=45;slider.value=freeAngle;slider.setAttribute('aria-label','對稱軸角度');
+function freeNormal(){const t=freeAngle*Math.PI/180;return [Math.sin(t),Math.cos(t)]}
+const slider=document.createElement('input');slider.type='range';slider.min=0;slider.max=180;slider.step=1;slider.value=freeAngle;slider.setAttribute('aria-label','對稱軸角度');
 const angleText=document.createElement('output');const ticks=document.createElement('div');ticks.className='angle-ticks';for(const a of [0,45,90,135,180]){const mark=document.createElement('span');mark.textContent=a+'°';ticks.append(mark)}
 const rotation=group('對稱軸角度',angleText,slider,ticks);rotation.classList.add('rotation-control');slider.oninput=()=>{freeAngle=Number(slider.value);draw()};
 const picker=document.createElement('div');picker.id='practice-picker';picker.setAttribute('aria-label','選擇練習題型');const samples=[[[25,35]],[[20,25],[40,85]],[[20,25],[45,40],[35,85],[15,70]]];['點','線段','圖形'].forEach((name,i)=>{const b=button(name,()=>{kind=i;mode='quiz';deck=[];count=0;next()});const pts=samples[i];b.innerHTML=`<svg viewBox="0 0 120 110" aria-hidden="true"><rect width="120" height="110" rx="6" fill="${['#e8f2fc','#e2f3ec','#fff0e1'][i]}"/><path d="M60 5V105" stroke="#329b7c" stroke-dasharray="4 3"/>${shape(pts,'#4389c5',true)}${shape(pts.map(([x,y])=>[120-x,y]),'#d98291',true,'4 3')}</svg><strong>${name}</strong>`;picker.append(b)});ctrl.after(picker);

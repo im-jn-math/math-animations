@@ -18,8 +18,8 @@ main.geometry-lesson:not(.reflection-page) #note{grid-column:1;grid-row:4;align-
 
 /* Reflection layout */
 main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);grid-template-rows:1fr;align-items:center;gap:24px;overflow:auto}
-.reflection-page .reflection-tools{display:flex;flex-direction:column;gap:20px;min-width:0;width:100%;align-self:center}
-.reflection-page #controls{display:flex;flex-direction:column;gap:24px;width:100%}
+.reflection-page .reflection-tools{display:flex;flex-direction:column;gap:12px;min-width:0;width:100%;align-self:center}
+.reflection-page #controls{display:flex;flex-direction:column;gap:14px;width:100%;margin:0;align-items:stretch}
 .reflection-page .toolgroup{display:grid;gap:8px;min-width:0}
 .reflection-page .mode-selector{grid-template-columns:repeat(2,minmax(0,1fr))}
 .reflection-page .toolcaption{grid-column:1/-1;font-size:14px;color:#344054;font-weight:600}
@@ -28,9 +28,9 @@ main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300
 .reflection-page .rotation-control output{color:#287A65;font-weight:700}
 .reflection-page .rotation-control input,.reflection-page .angle-ticks{grid-column:1/-1;width:100%;margin:0;min-width:0}
 .reflection-page .angle-ticks{display:flex;justify-content:space-between;font-size:12px;color:#344054;padding:0 3px}
-.reflection-page #controls button,.reflection-page #reflection-actions button{min-height:44px;border-radius:8px;font-size:14px;padding:6px;min-width:0}
-.reflection-page #reflection-actions{display:flex;gap:8px;width:100%}
-.reflection-page #reflection-actions button{flex:1}
+.reflection-page #controls button,.reflection-page #reflection-actions button{min-height:44px;border-radius:8px;font-size:14px;padding:8px 10px;min-width:0;border:1px solid #A0AAB4;background:#FFFFFF;color:#344054;white-space:nowrap}
+.reflection-page #reflection-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}
+.reflection-page #reflection-actions button:first-child,.reflection-page #reflection-actions button:last-child{grid-column:1/-1}.reflection-page #controls button.active{background:#287A65;color:#FFFFFF;border-color:#287A65}.reflection-page #controls button:disabled,.reflection-page #reflection-actions button:disabled{opacity:.45;cursor:default}
 .reflection-page #diagram{grid-column:2;grid-row:1;width:min(100%,calc(100dvh - 145px));height:auto;aspect-ratio:1;min-height:0;justify-self:center;background:transparent;touch-action:none}
 .reflection-page #practice-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
 .reflection-page #practice-picker button{min-width:0;padding:4px;font-size:14px}
