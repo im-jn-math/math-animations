@@ -1,3 +1,4 @@
+:root{--stroke-hairline:0.8;--stroke-thin:1.2;--stroke-auxiliary:1.5;--stroke-main:2;--stroke-emphasis:2.5;--stroke-bold:3.5;--diagram-font:system-ui,"Microsoft JhengHei",sans-serif;}
 /* Common lesson alignment, excluding fullscreen. */
 html:not(.animation-landscape) main.lesson,main.geometry-lesson{box-sizing:border-box;padding:16px 24px!important;gap:8px!important}
 html:not(.animation-landscape) main.lesson>.lesson-top,main.geometry-lesson>.lesson-top{display:flex!important;align-items:center;min-height:36px!important;height:36px;flex:none;margin:0!important;padding:0!important}
