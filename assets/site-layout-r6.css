@@ -15,7 +15,7 @@ aside a.header-back{display:none!important}.mobile-back,.category-back-row{displ
 #diagram,.panel svg[data-interactive]{touch-action:none!important;overscroll-behavior:contain;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 
 @media(max-width:700px){body aside{z-index:1000!important}body aside:not(.open) a.header-back,body aside.open>a.header-back{display:inline-flex!important;flex:0 0 40px!important;width:40px!important}body:has(aside.open) main .panelhead,body:has(aside.open) main #fullscreen,body:has(aside.open) main #full{visibility:hidden!important}}
-main.geometry-lesson #note.views-note{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 12px;font-size:12px;line-height:1.4;white-space:normal} .views-note span,.views-note strong{white-space:nowrap}.views-note strong{color:#174c3d;font-weight:600}
+main.geometry-lesson #note.views-note{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;font-size:12px;line-height:1.4;white-space:normal;color:#A0AAB4;text-align:center} .views-note span,.views-note strong{white-space:nowrap}.views-note strong{color:#174c3d;font-weight:600}
 
 /* r9: invisible scrollbars, preserve scrolling */
 *{scrollbar-width:none!important;-ms-overflow-style:none!important}*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
