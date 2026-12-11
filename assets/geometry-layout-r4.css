@@ -41,20 +41,25 @@ main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300
 @media(max-width:700px){
 main.reflection-page{height:calc(100dvh - 64px);overflow:hidden}
 main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch;gap:3px;overflow:hidden}
-.reflection-page .reflection-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.reflection-page .reflection-tools{--mode-height:58px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto var(--mode-height) 36px auto;gap:4px}
 .reflection-page #controls,.reflection-page .mode-content,.reflection-page #reflection-actions{display:contents}
-.reflection-page .mode-selector,.reflection-page .rotation-control,.reflection-page #practice-picker,.reflection-page #note{grid-column:1/-1;grid-row:auto}
+.reflection-page .mode-selector{grid-column:1/-1;grid-row:1}
+.reflection-page .rotation-control,.reflection-page #practice-picker{grid-column:1/-1;grid-row:2;min-height:0}
+.reflection-page #note{grid-column:1/-1;grid-row:4}
 .reflection-page .toolgroup{gap:2px}
-.reflection-page .rotation-control{grid-template-rows:18px 40px;gap:0}
-.reflection-page #controls #finish-figure{grid-column:auto;grid-row:auto}
+.reflection-page .rotation-control{grid-template-rows:18px minmax(0,1fr);gap:0}
+.reflection-page #controls #finish-figure{grid-column:1;grid-row:3}
+.reflection-page #reflection-actions button{grid-row:3}
 .reflection-page #reflection-actions button:last-child{grid-column:1/-1}
 .reflection-page #controls .mode-selector button,.reflection-page #reflection-actions button,.reflection-page #controls #finish-figure{height:36px;min-height:36px;padding:4px 6px;font-size:13px}
 .reflection-page .angle-track{height:40px}
 .reflection-page .angle-track .track-art,.reflection-page .angle-track input{height:24px}
 .reflection-page .angle-ticks{height:40px}
 .reflection-page .angle-ticks>*{top:24px}
-.reflection-page #practice-picker button{height:76px;min-height:0;padding:3px;gap:1px;font-size:12px}
-.reflection-page #practice-picker svg{flex:0 0 38px;height:38px;width:auto}
-.reflection-page #note{font-size:11px;line-height:1.25}
+.reflection-page #practice-picker button{height:100%;min-height:0;padding:2px;gap:1px;font-size:12px;line-height:14px}
+.reflection-page #practice-picker svg{flex:0 0 32px;height:32px;width:auto}
+.reflection-page #note{font-size:11px;line-height:1.25;display:grid;align-items:center}
+.reflection-page #note::before,.reflection-page #note-text{grid-area:1/1}
+.reflection-page #note::before{content:"點選任意格點，連續點選可畫線段；三點以上可按完成圖形或 Enter。";visibility:hidden}
 .reflection-page #diagram{grid-column:1;grid-row:2;width:100%;height:100%;min-height:0;aspect-ratio:auto;align-self:stretch}
 }
