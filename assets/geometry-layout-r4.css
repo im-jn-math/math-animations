@@ -18,8 +18,8 @@ main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300
 .reflection-page .rotation-control .toolcaption{grid-column:1}
 .reflection-page .rotation-control output{color:#287A65;font-weight:700}
  .reflection-page .angle-track{grid-column:1/-1;position:relative;height:48px;min-width:0}
-.reflection-page .angle-track .track-art{position:absolute;top:0;left:0;width:100%;height:32px;min-height:0;background:none;pointer-events:none;border-radius:0}
-.reflection-page .angle-track input{appearance:none;-webkit-appearance:none;position:absolute;top:0;left:0;width:100%;height:32px;margin:0;min-width:0;background:transparent;z-index:1;cursor:pointer}
+.reflection-page .angle-track .track-art{position:absolute;top:0;left:0;width:100%;height:32px;min-height:0;max-height:none;display:block;background:none;pointer-events:none;border-radius:0}
+.reflection-page .angle-track input{appearance:none;-webkit-appearance:none;position:absolute;top:0;left:0;width:100%;height:32px;margin:0;padding:0;border:0;box-sizing:border-box;min-width:0;background:transparent;z-index:1;cursor:pointer}
 .reflection-page .angle-track input::-webkit-slider-runnable-track{height:6px;background:transparent}
 .reflection-page .angle-track input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:16px;height:16px;margin-top:-5px;border:0;border-radius:50%;background:#287A65}
 .reflection-page .angle-track input::-moz-range-track{height:6px;background:transparent}
