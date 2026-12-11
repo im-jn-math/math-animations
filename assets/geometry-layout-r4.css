@@ -17,16 +17,19 @@ main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300
 .reflection-page .toolgroup{display:grid;gap:8px;min-width:0}
 .reflection-page .mode-selector{grid-template-columns:repeat(2,minmax(0,1fr))}
 .reflection-page .toolcaption{grid-column:1/-1;font-size:14px;color:#344054;font-weight:600}
-.reflection-page .rotation-control{grid-template-columns:1fr auto;align-items:center;height:140px;align-content:start;gap:8px}
+.reflection-page .rotation-control{grid-template-columns:1fr auto;align-items:center;align-content:start;gap:8px}
 .reflection-page .rotation-control .toolcaption{grid-column:1}
 .reflection-page .rotation-control output{color:#287A65;font-weight:700}
  .reflection-page .angle-track{grid-column:1/-1;position:relative;height:48px;min-width:0}
-.reflection-page .angle-track input{position:absolute;top:0;left:0;width:100%;height:20px;margin:0;min-width:0;z-index:1}
-.reflection-page .angle-ticks{position:absolute;inset:0 8px auto;height:48px;display:grid;grid-template-columns:repeat(5,1fr);pointer-events:none;font-size:12px;color:#344054;z-index:2}
-.reflection-page .angle-ticks>*{position:absolute;top:28px;transform:translateX(-50%);white-space:nowrap}
+.reflection-page .angle-track .track-art{position:absolute;top:0;left:0;width:100%;height:32px;min-height:0;background:none;pointer-events:none;border-radius:0}
+.reflection-page .angle-track input{appearance:none;-webkit-appearance:none;position:absolute;top:0;left:0;width:100%;height:32px;margin:0;min-width:0;background:transparent;z-index:1;cursor:pointer}
+.reflection-page .angle-track input::-webkit-slider-runnable-track{height:6px;background:transparent}
+.reflection-page .angle-track input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:16px;height:16px;margin-top:-5px;border:0;border-radius:50%;background:#287A65}
+.reflection-page .angle-track input::-moz-range-track{height:6px;background:transparent}
+.reflection-page .angle-track input::-moz-range-thumb{width:16px;height:16px;border:0;border-radius:50%;background:#287A65}
+.reflection-page .angle-ticks{position:absolute;inset:0 8px auto;height:48px;pointer-events:none;font-size:12px;color:#344054;z-index:2}
+.reflection-page .angle-ticks>*{position:absolute;top:32px;transform:translateX(-50%);white-space:nowrap}
 .reflection-page .angle-ticks>:nth-child(1){left:0}.reflection-page .angle-ticks>:nth-child(2){left:25%}.reflection-page .angle-ticks>:nth-child(3){left:50%}.reflection-page .angle-ticks>:nth-child(4){left:75%}.reflection-page .angle-ticks>:nth-child(5){left:100%}
-.reflection-page .angle-ticks button::before{content:"";position:absolute;left:50%;top:-18px;transform:translate(-50%,-50%);width:7px;height:7px;border:1px solid #287A65;background:#fff;border-radius:50%;pointer-events:none}
-.reflection-page .angle-ticks button[aria-pressed="true"]::before{background:#287A65;border-color:#287A65;opacity:0}
 .reflection-page #controls .angle-ticks button{border:0;background:transparent;color:#344054;padding:0;font-size:12px;min-height:0;height:auto;border-radius:0;pointer-events:auto;line-height:16px}
 .reflection-page #controls .mode-selector button,.reflection-page #reflection-actions button{height:44px;min-height:44px;border-radius:8px;font-size:14px;padding:8px 10px;min-width:0;border:1px solid #A0AAB4;background:#FFFFFF;color:#344054;white-space:nowrap}
 .reflection-page #reflection-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}
