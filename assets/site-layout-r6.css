@@ -1,9 +1,9 @@
 :root{--stroke-hairline:0.8;--stroke-thin:1.2;--stroke-auxiliary:1.5;--stroke-main:2;--stroke-emphasis:2.5;--stroke-bold:3.5;--diagram-font:system-ui,"Microsoft JhengHei",sans-serif;}
 /* Common lesson alignment, excluding fullscreen. */
 html:not(.animation-landscape) main.lesson,main.geometry-lesson{box-sizing:border-box;padding:16px 24px!important;gap:8px!important}
-html:not(.animation-landscape) main.lesson>.lesson-top,main.geometry-lesson>.lesson-top{display:flex!important;align-items:center;min-height:36px!important;height:36px;flex:none;margin:0!important;padding:0!important}
+html:not(.animation-landscape) main.lesson>.lesson-top,main.geometry-lesson>.lesson-top{display:flex!important;align-items:center;min-height:var(--lesson-top-height,36px)!important;height:var(--lesson-top-height,36px);flex:none;margin:0!important;padding:0!important}
 html:not(.animation-landscape) main.lesson>.lesson-top small,main.geometry-lesson>.lesson-top small{font-size:13px;font-weight:400;color:#A0AAB4}
-html:not(.animation-landscape) main.lesson>.title-row,main.geometry-lesson>h1{min-height:38px!important;height:38px;flex:none;margin:0!important;padding:0!important;display:flex;align-items:center}
+html:not(.animation-landscape) main.lesson>.title-row,main.geometry-lesson>h1{min-height:var(--lesson-title-height,38px)!important;height:var(--lesson-title-height,38px);flex:none;margin:0!important;padding:0!important;display:flex;align-items:center}
 html:not(.animation-landscape) main.lesson h1,main.geometry-lesson>h1{font-size:24px!important;line-height:1.2;margin:0!important}
 html:not(.animation-landscape) main.lesson>.panel,main.geometry-lesson>.lesson{box-sizing:border-box;width:100%;max-width:none;border:1px solid #dce5df;border-radius:18px;margin:0!important;padding:12px!important;box-shadow:none}
 .category-back-row .mobile-back{width:36px;height:36px;min-height:36px;padding:0;justify-content:center;align-items:center;font-size:22px;border:1px solid #b9d4c8;border-radius:9px;background:white;color:#174c3d;text-decoration:none}
