@@ -39,16 +39,20 @@ main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(240px,300
 .reflection-page #note{font-size:14px;line-height:1.6;margin:0}
 .reflection-page [hidden]{display:none!important}
 @media(max-width:700px){
-main.reflection-page{height:calc(100dvh - 64px);overflow:hidden;--lesson-top-height:18px;--lesson-title-height:26px}
-main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch;gap:4px;overflow:hidden}
+main.reflection-page{height:calc(100dvh - 64px);overflow:hidden}
+main.reflection-page>.lesson{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch;gap:3px;overflow:hidden}
 .reflection-page .reflection-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .reflection-page #controls,.reflection-page .mode-content,.reflection-page #reflection-actions{display:contents}
 .reflection-page .mode-selector,.reflection-page .rotation-control,.reflection-page #practice-picker,.reflection-page #note{grid-column:1/-1;grid-row:auto}
-.reflection-page .toolgroup{gap:3px}
-.reflection-page .rotation-control{grid-template-rows:18px 48px;gap:0}
+.reflection-page .toolgroup{gap:2px}
+.reflection-page .rotation-control{grid-template-rows:18px 40px;gap:0}
 .reflection-page #controls #finish-figure{grid-column:auto;grid-row:auto}
 .reflection-page #reflection-actions button:last-child{grid-column:1/-1}
 .reflection-page #controls .mode-selector button,.reflection-page #reflection-actions button,.reflection-page #controls #finish-figure{height:36px;min-height:36px;padding:4px 6px;font-size:13px}
+.reflection-page .angle-track{height:40px}
+.reflection-page .angle-track .track-art,.reflection-page .angle-track input{height:24px}
+.reflection-page .angle-ticks{height:40px}
+.reflection-page .angle-ticks>*{top:24px}
 .reflection-page #practice-picker button{padding:3px;gap:1px;font-size:12px}
 .reflection-page #practice-picker svg{height:38px;width:auto}
 .reflection-page #note{font-size:11px;line-height:1.25}
