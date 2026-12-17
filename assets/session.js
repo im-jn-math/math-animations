@@ -2,4 +2,4 @@ import './admin-config.js';
 const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
 export const client=createClient(ADMIN_CONFIG.url,ADMIN_CONFIG.publishableKey);
 export async function verifyAdmin(){const {data,error}=await client.auth.getSession();if(error)throw error;if(!data.session)return false;const u=await client.auth.getUser();if(u.error)throw u.error;const a=await client.from('admin_users').select('user_id').eq('user_id',u.data.user.id).maybeSingle();if(a.error)throw a.error;return !!a.data;}
-export const adminReady=verifyAdmin();
+export const adminReady=verifyAdmin().then(ok=>{try{if(ok)sessionStorage.setItem('math-admin-ui','1');else sessionStorage.removeItem('math-admin-ui')}catch{}return ok}).catch(e=>{try{sessionStorage.removeItem('math-admin-ui')}catch{}throw e});
