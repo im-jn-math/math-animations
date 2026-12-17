@@ -1,4 +1,4 @@
-import {client,adminReady,verifyAdmin} from './session.js?v=115';
+import {client,adminReady,verifyAdmin} from './session.js?v=116';
 const $=id=>document.getElementById(id), msg=t=>{ $('notice').textContent=t; for(const d of document.querySelectorAll('dialog[open]')){let n=d.querySelector('.dialognotice');if(!n){n=document.createElement('p');n.className='dialognotice';n.setAttribute('role','status');d.append(n)}n.textContent=t} };
 let materials=[], categories=[];
 const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};

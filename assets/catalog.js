@@ -1,4 +1,4 @@
-import {client,adminReady} from './session.js?v=115';
+import {client,adminReady,catalogReady} from './session.js?v=116';
 const root=new URL('../',import.meta.url);
 const main=document.querySelector('main'), groups=[...main.querySelectorAll('.tiles')];
 const ids=['geometry','construction','triangle-centers'];
@@ -11,4 +11,4 @@ const genericArt='<svg viewBox="0 -5 240 175" aria-hidden="true" style="backgrou
 const lock='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>';
 let admin=false;
 function card(m){const a=make('a');a.className='tile catalog-upload'+(admin?'':' catalog-locked');a.href=new URL('access/',root);const art=make('div');art.className='catalog-art';art.innerHTML=m.title.includes('九點圓')?nineArt:genericArt;if(!admin){const l=make('span');l.className='catalog-lock';l.innerHTML=lock;art.append(l)}a.append(art,make('h2',m.title),make('small',admin?'開始學習 →':'授權觀看 →'));a.onclick=async e=>{e.preventDefault();if(!admin){const d=document.createElement('dialog');d.className='catalog-notice';const heading=make('h2','此教材需授權觀看');const note=make('p','請透過老師提供的授權連結進入教材。');const close=make('button','返回教材');close.onclick=()=>d.close();d.append(heading,note,close);d.addEventListener('close',()=>d.remove(),{once:true});document.body.append(d);d.showModal();return}location.href=new URL('access/?material='+encodeURIComponent(m.id),root).href};return a}
-try{admin=await adminReady;const {data,error}=await client.rpc('get_public_catalog');if(error)throw error;for(const m of data||[]){if(m.title==='非公開測試教材')continue;const g=groupFor({id:m.category,title:m.category_title});if(g)g.append(card(m))}if(location.hash.startsWith('#catalog-'))document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView()}catch(e){const p=make('p','上傳教材清單暫時無法載入。');p.setAttribute('role','status');main.append(p);console.warn(e)}
+try{admin=await adminReady;const data=await catalogReady;for(const m of data||[]){if(m.title==='非公開測試教材')continue;const g=groupFor({id:m.category,title:m.category_title});if(g)g.append(card(m))}if(location.hash.startsWith('#catalog-'))document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView()}catch(e){const p=make('p','上傳教材清單暫時無法載入。');p.setAttribute('role','status');main.append(p);console.warn(e)}

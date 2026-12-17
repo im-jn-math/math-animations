@@ -1,1 +1,25 @@
-[hidden]{display:none!important}.admin-page section{background:white}.admin-page #dashboard{display:grid;gap:8px}.admin-page h2{font-size:20px;color:#174c3d}.admin-page label{display:block;margin:8px 0}.admin-page input:not([type=checkbox]),.admin-page select{display:block;width:100%;max-width:460px;min-height:44px;padding:10px;border:1px solid #d3dfd9;border-radius:8px;font:inherit;margin:6px 0 14px}.admin-page button{min-height:44px;border-radius:8px;background:#287a65;color:white;border:1px solid #287a65;margin:3px}.admin-page button:disabled{opacity:.5}.admin-page input[type=checkbox]{width:auto}.admin-page details{border:1px solid #dce5df;border-radius:8px;margin:10px 0;padding:12px}.admin-page summary{cursor:pointer}.admin-page .item{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px;border-bottom:1px solid #dce5df}.admin-page .item span:first-child{flex:1}.admin-page .muted{color:#667870}.admin-page #notice{white-space:pre-wrap;overflow-wrap:anywhere;color:#174c3d}.admin-page .linkrow{padding:12px 0;border-bottom:1px solid #dce5df}.admin-page dialog{width:min(92vw,520px);max-height:90dvh;overflow:auto;border:1px solid #dce5df;border-radius:12px;padding:24px;color:#174c3d}.admin-page dialog::backdrop{background:#102e2680}.admin-page .overview{color:#287a65;margin-right:12px}.admin-page #login h1{margin-top:0}.admin-page #categorylist .item,.admin-page #materials .item{min-width:0}.admin-page #choices label{display:flex;align-items:center;gap:8px}@media(max-width:700px){.admin-page .item{gap:5px}.admin-page dialog{padding:16px}}
+[hidden]{display:none!important}
+.admin-page section{background:#fff}
+.admin-page #dashboard{display:grid;gap:12px}
+.admin-page h1{font-size:24px;color:#174c3d;margin:0 0 8px}
+.admin-page h2{font-size:18px;color:#174c3d;margin:0 0 12px}
+.admin-page label{display:block;margin:12px 0;font-size:14px;font-weight:550;color:#344054}
+.admin-page input:not([type=checkbox]),.admin-page select{box-sizing:border-box;display:block;width:100%;max-width:460px;height:44px;padding:0 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;background:#fff;color:#344054;margin:6px 0 0}
+.admin-page input[type=file]{padding:9px;height:auto;min-height:44px}
+.admin-page input:focus,.admin-page select:focus{outline:2px solid #287a6550;outline-offset:1px}
+.admin-page button{min-height:44px;border-radius:8px;background:#fff;color:#174c3d;border:1px solid #dce5df;padding:8px 14px;margin:3px;font:inherit;cursor:pointer}
+.admin-page button:hover{background:#f4f6f5}.admin-page button:disabled{opacity:.45;cursor:default}
+.admin-page button[type=submit],.admin-page #signin,.admin-page #mnew,.admin-page #cnew,.admin-page #create,.admin-page #copy{background:#287a65;color:white;border-color:#287a65}
+.admin-page input[type=checkbox]{width:18px;height:18px;accent-color:#287a65}
+.admin-page details{border:1px solid #dce5df;border-radius:8px;margin:10px 0;padding:12px}
+.admin-page summary{cursor:pointer;color:#174c3d;font-weight:550}
+.admin-page .item{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #dce5df}
+.admin-page .item:last-child,.admin-page .linkrow:last-child{border-bottom:0}.admin-page .item span:first-child{flex:1;min-width:0;overflow-wrap:anywhere}
+.admin-page .muted{color:#667870;font-size:14px;line-height:1.6}
+.admin-page #notice{white-space:pre-wrap;overflow-wrap:anywhere;color:#174c3d;font-size:14px;margin:8px 0}
+.admin-page .linkrow{padding:12px 0;border-bottom:1px solid #dce5df}.admin-page .linkrow p{font-size:14px;color:#667870}
+.admin-page dialog{box-sizing:border-box;width:min(92vw,520px);max-height:90dvh;overflow:auto;border:1px solid #dce5df;border-radius:18px;padding:24px;color:#344054;background:#fff}
+.admin-page dialog::backdrop{background:#102e2650}.admin-page .overview{color:#287a65;margin-right:12px}
+.admin-page #login{align-self:center}.admin-page #login form{width:100%}.admin-page #login #signin{width:100%;margin:16px 0 0}.admin-page #login p{color:#667870;font-size:14px;margin:0 0 20px}
+.admin-page #categorylist .item,.admin-page #materials .item{min-width:0}.admin-page #choices label{display:flex;align-items:center;gap:8px}
+@media(max-width:700px){.admin-page .item{gap:5px}.admin-page dialog{padding:16px}}
