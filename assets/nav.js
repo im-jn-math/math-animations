@@ -12,7 +12,7 @@ function bindCredit(e){if(!e||e.dataset.creditBound)return;e.dataset.creditBound
 let cached=[];try{cached=JSON.parse(sessionStorage.getItem('math-public-catalog')||'[]');if(!Array.isArray(cached))cached=[]}catch{}
 let admin=false;
 try{admin=sessionStorage.getItem('math-nav-admin')==='true'}catch{}
-const session=import(new URL('assets/session.js?v=118',root).href);
+const session=import(new URL('assets/session.js?v=128',root).href);
 function render(rows){
 const groups=buildGroups(rows);
 const old=aside.querySelector('.nav-links');const expanded=new Set([...aside.querySelectorAll('details[open]')].map(d=>d.dataset.group));
