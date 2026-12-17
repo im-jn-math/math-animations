@@ -3,7 +3,7 @@ window.TriangleGeometry = (() => {
  const presets={acute:[[320,35],[55,295],[480,295]],right:[[55,35],[55,295],[480,295]],obtuse:[[320,125],[55,295],[480,295]]};
  const initial=name=>presets[name].map(p=>p.slice());
  const vertexRadius=6, hitRadius=32;
- const base=[0,-48,540,390];
+ const base=[0,-32,540,390];
  function frame(P,extra=[]){
    const pts=[...P,...extra].filter(p=>p&&p.every(Number.isFinite));
    const x=Math.min(base[0],...pts.map(p=>p[0]-38)), y=Math.min(base[1],...pts.map(p=>p[1]-38));
