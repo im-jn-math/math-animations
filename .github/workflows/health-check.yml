@@ -19,10 +19,14 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: |
-          curl --fail --silent --show-error \
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_KEY" ]; then
+            echo "Missing Supabase configuration."
+            exit 1
+          fi
+
+          curl --fail-with-body --silent --show-error \
             --max-time 30 \
-            --retry 2 \
             --header "apikey: $SUPABASE_KEY" \
-            --output /dev/null \
-            "$SUPABASE_URL/rest/v1/"
-          echo "Supabase API is reachable."
+            --header "Accept: application/json" \
+            --write-out "\nHTTP status: %{http_code}\n" \
+            "${SUPABASE_URL%/}/rest/v1/"
