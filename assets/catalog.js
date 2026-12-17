@@ -1,5 +1,5 @@
-import {fixedGroups,categoryId,visibleRows,authorizationNotice} from './catalog-model.js?v=117';
-import {adminReady,catalogReady} from './session.js?v=117';
+const {fixedGroups,categoryId,visibleRows,authorizationNotice}=window.MathCatalog;
+import {adminReady,catalogReady} from './session.js?v=118';
 const root=new URL('../',import.meta.url);
 const main=document.querySelector('main'), groups=[...main.querySelectorAll('.tiles')];
 const make=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
