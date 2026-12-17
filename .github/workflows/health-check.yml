@@ -14,19 +14,16 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Check Supabase API
+      - name: Check database connection
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: |
-          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_KEY" ]; then
-            echo "Missing Supabase configuration."
-            exit 1
-          fi
-
-          curl --fail-with-body --silent --show-error \
+          curl --fail --silent --show-error \
             --max-time 30 \
+            --retry 2 \
+            --head \
             --header "apikey: $SUPABASE_KEY" \
-            --header "Accept: application/json" \
-            --write-out "\nHTTP status: %{http_code}\n" \
-            "${SUPABASE_URL%/}/rest/v1/"
+            --output /dev/null \
+            "${SUPABASE_URL%/}/rest/v1/categories?select=*&limit=1"
+          echo "Database connection successful."
