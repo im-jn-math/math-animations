@@ -1,4 +1,4 @@
-import {client,adminReady} from './session.js?v=113';
+import {client,adminReady} from './session.js?v=114';
 const root=new URL('../',import.meta.url);
 const main=document.querySelector('main'), groups=[...main.querySelectorAll('.tiles')];
 const ids=['geometry','construction','triangle-centers'];
