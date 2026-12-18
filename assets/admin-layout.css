@@ -1,11 +1,12 @@
 [hidden]{display:none!important}
 .admin-page section{background:#fff}
-.admin-page #dashboard{display:grid;gap:12px}
+.admin-page #dashboard{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.admin-page #dashboard>section,.admin-page form,.admin-page label,.admin-page details,.admin-page #materials,.admin-page #categorylist,.admin-page #choices{min-width:0;max-width:100%}
 .admin-page h1{font-size:24px;color:#174c3d;margin:0 0 8px}
 .admin-page h2{font-size:18px;color:#174c3d;margin:0 0 12px}
 .admin-page label{display:block;margin:12px 0;font-size:14px;font-weight:550;color:#344054}
-.admin-page input:not([type=checkbox]),.admin-page select{box-sizing:border-box;display:block;width:100%;max-width:460px;height:44px;padding:0 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;background:#fff;color:#344054;margin:6px 0 0}
-.admin-page input[type=file]{padding:9px;height:auto;min-height:44px}
+.admin-page input:not([type=checkbox]):not([type=hidden]),.admin-page select{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:min(100%,460px);height:44px;padding:0 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;background:#fff;color:#344054;margin:6px 0 0}
+.admin-page input[type=file]{padding:9px;height:auto;min-height:44px;overflow:hidden;text-overflow:ellipsis}
 .admin-page input:focus,.admin-page select:focus{outline:2px solid #287a6550;outline-offset:1px}
 .admin-page button{min-height:44px;border-radius:8px;background:#fff;color:#174c3d;border:1px solid #dce5df;padding:8px 14px;margin:3px;font:inherit;cursor:pointer}
 .admin-page button:hover{background:#f4f6f5}.admin-page button:disabled{opacity:.45;cursor:default}
@@ -14,12 +15,36 @@
 .admin-page details{border:1px solid #dce5df;border-radius:8px;margin:10px 0;padding:12px}
 .admin-page summary{cursor:pointer;color:#174c3d;font-weight:550}
 .admin-page .item{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #dce5df}
-.admin-page .item:last-child,.admin-page .linkrow:last-child{border-bottom:0}.admin-page .item span:first-child{flex:1;min-width:0;overflow-wrap:anywhere}
+.admin-page .item:last-child,.admin-page .linkrow:last-child{border-bottom:0}.admin-page .item-info,.admin-page .item-actions{display:contents}.admin-page .item-title{flex:1;min-width:0;overflow-wrap:anywhere}.admin-page .item-source{min-width:0;overflow-wrap:anywhere}
 .admin-page .muted{color:#667870;font-size:14px;line-height:1.6}
 .admin-page #notice{white-space:pre-wrap;overflow-wrap:anywhere;color:#174c3d;font-size:14px;margin:8px 0}
 .admin-page .linkrow{padding:12px 0;border-bottom:1px solid #dce5df}.admin-page .linkrow p{font-size:14px;color:#667870}
-.admin-page dialog{box-sizing:border-box;width:min(92vw,520px);max-height:90dvh;overflow:auto;border:1px solid #dce5df;border-radius:18px;padding:24px;color:#344054;background:#fff}
+.admin-page dialog{box-sizing:border-box;width:min(calc(100% - 24px),520px);max-width:calc(100% - 24px);min-width:0;max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #dce5df;border-radius:18px;padding:24px;color:#344054;background:#fff}
 .admin-page dialog::backdrop{background:#102e2650}.admin-page .overview{color:#287a65;margin-right:12px}
 .admin-page #login{align-self:center}.admin-page #login form{width:100%}.admin-page #login #signin{width:100%;margin:16px 0 0}.admin-page #login p{color:#667870;font-size:14px;margin:0 0 20px}
-.admin-page #categorylist .item,.admin-page #materials .item{min-width:0}.admin-page #choices label{display:flex;align-items:center;gap:8px}
-@media(max-width:700px){.admin-page .item{gap:5px}.admin-page dialog{padding:16px}}
+.admin-page #categorylist .item,.admin-page #materials .item{min-width:0}
+.admin-page #choices label{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.admin-page #choices input[type=checkbox]{flex:none}
+.admin-page .dialognotice,.admin-page .linkrow{overflow-wrap:anywhere}
+.admin-page dialog h2:focus{outline:none}
+/* Touch controls must remain at least 16px to avoid iOS focus zoom. */
+@media(max-width:700px),(pointer:coarse){
+ .admin-page input:not([type=checkbox]):not([type=hidden]),.admin-page select{font-size:16px}
+}
+@media(max-width:700px){
+ .admin-page .item{gap:8px}
+ .admin-page details{padding:8px}
+ .admin-page #materials .item,.admin-page #categorylist .item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
+ .admin-page .item-info{display:grid;gap:4px;min-width:0}
+ .admin-page .item-source{font-size:13px;color:#667870;line-height:1.4}
+ .admin-page .item-actions{display:flex;align-items:center;gap:5px}
+ .admin-page .item-actions button{margin:0;padding:8px 10px;min-width:44px;white-space:nowrap}
+ .admin-page dialog{padding:16px}
+ .admin-page dialog form{display:flow-root}
+ .admin-page dialog .dialog-actions{display:flex;flex-wrap:wrap;gap:8px}
+ .admin-page dialog .dialog-actions button{margin:0;min-width:0}
+}
+@media(max-width:360px){
+ .admin-page #materials .item{grid-template-columns:minmax(0,1fr)}
+ .admin-page #materials .item-actions{justify-self:end}
+}
