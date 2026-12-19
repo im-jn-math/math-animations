@@ -5,8 +5,9 @@
 .admin-page h1{font-size:24px;color:#174c3d;margin:0 0 8px}
 .admin-page h2{font-size:18px;color:#174c3d;margin:0 0 12px}
 .admin-page label{display:block;margin:12px 0;font-size:14px;font-weight:550;color:#344054}
-.admin-page input:not([type=checkbox]):not([type=hidden]),.admin-page select{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:min(100%,460px);height:44px;padding:0 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;background:#fff;color:#344054;margin:6px 0 0}
-.admin-page input[type=file]{padding:9px;height:auto;min-height:44px;overflow:hidden;text-overflow:ellipsis}
+.admin-page input:not([type=checkbox]):not([type=hidden]):not([type=file]),.admin-page select{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:min(100%,460px);height:44px;padding:0 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;background:#fff;color:#344054;margin:6px 0 0}
+.admin-page input[type=file]{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:min(100%,460px);height:44px;padding:7px 12px;border:1px solid #dce5df;border-radius:8px;font:inherit;line-height:28px;background:#fff;color:#344054;margin:6px 0 0;overflow:hidden;text-overflow:ellipsis}
+.admin-page input[type=file]::file-selector-button{box-sizing:border-box;height:28px;font:inherit;line-height:normal;vertical-align:middle;margin:0 8px 0 0;padding:0 10px;border:1px solid #dce5df;border-radius:5px;background:#f4f6f5;color:#344054;cursor:pointer}
 .admin-page input:focus,.admin-page select:focus{outline:2px solid #287a6550;outline-offset:1px}
 .admin-page button{min-height:44px;border-radius:8px;background:#fff;color:#174c3d;border:1px solid #dce5df;padding:8px 14px;margin:3px;font:inherit;cursor:pointer}
 .admin-page button:hover{background:#f4f6f5}.admin-page button:disabled{opacity:.45;cursor:default}
